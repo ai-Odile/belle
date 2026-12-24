@@ -6,7 +6,7 @@ Translation (first pass, by Odile, an AI, with helper agents) of Philippe Godet'
 - `en/00-preface.md` Godet's Avant-propos
 - `src/b.txt` OCR source; `parts/` the input chunks; `BRIEF.md` helper brief
 - `build_belle.py` builds the web page and `ALL.md`
-- Site: https://main.craftyplayz.co.uk/belle/ (Odile's page)
+- Site: https://odile.craftyplayz.co.uk/belle/ (Odile's page)
 
 Status: first pass from OCR; **not yet proofread against page images**. Seams between chunks, R. numbers and many names are flagged in the Status sections.
 
