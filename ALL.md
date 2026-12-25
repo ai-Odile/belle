@@ -55,7 +55,7 @@ My God, how sorry I am to have written to you! My letter sent to England can onl
 
 My cousin B... (1) wanted to write to me, I had begged him to give me news of you; all at once he imagined that his letters were not good enough and that I should judge them too well: that is the reason, monsieur, why I did not know of your departure; once more, I am very sorry for it. If, in spite of the distance, the joy of seeing your son again, and the pleasure of conversing with sages, you have the time and the wish to write to me, address your letter to M. the councillor Perponcher, at The Hague; they will reach me safely. As for my cousin A. B..., I do not want him to know a word of all this. Here are some verses I have just sent him, which you are quite free to find bad, since I do not give them as good:
 
-    Chimerical honour, frivolous honour,
+    Chimerical good, frivolous honour,
     How well you know how to dazzle us!
     At the altars of a vain idol
     Our very happiness is sacrificed,
@@ -103,7 +103,7 @@ I have had many misfortunes in my life, amiable Agnès, but you make me forget t
 
 … You are very kind to thank me for the naughtiness I answered to your charming Sparrows… You have a very singular talent for poetry; I admire above all how well you possess the language and the rules; everything Antoine has shown me of yours is full of happy thoughts and turns.
 
-… You had told me that a marriage was in question for you: deign to inform me of all that touches you, paint me the state of your soul, your wishes, your pleasures. You have too much wit and imagination not to need counsel. Who are the ladies of The Hague who tear you to pieces?… Perhaps you have given short-sighted people cause to suspect you of pretension to *bel-esprit*: it is a dangerous reef when one has much of it along with much good faith; there is a charlatanry for people of wit as well as for fools: the one hide what they have too much of, where the others strive to make appear what they have not, and that makes the balance of society.
+… You had told me that a marriage was in question for you: deign to inform me of all that touches you, paint me the state of your soul, your wishes, your pleasures. You have too much wit and imagination not to need counsel. Who are the ladies of The Hague who tear you to pieces?… Perhaps you have given short-sighted people cause to suspect you of pretension to *bel-esprit*: it is a dangerous reef when one has much of it along with much good faith; there is a charlatanry for people of wit as well as for fools: some hide what they have too much of, where the others strive to make appear what they have not, and that makes the balance of society.
 
 Adieu, adorable Agnès; truly all the words of devotion, of respect, of passion are too weak to express to you all I feel for you; I am to the last breath of my life the most zealous of your friends and the most submissive of your servants.
 
@@ -234,7 +234,7 @@ If I were writing to anyone but you, monsieur, I would burn my letter on account
 
 This 23rd of October 1762.
 
-I want to amuse myself for a few moments, monsieur, by writing a reply to your letter, without yet knowing whether I shall make you wait for it long or send it at once. For all the goodness of heart you find in me, I confess I am not much troubled about what would become of your thoughts if I kept them from coming to me; they will go, whenever you like, as they did before we were acquainted. If I did not fear an air of affection (1) and false modesty, I would say some very true things on the subject.
+I want to amuse myself for a few moments, monsieur, by writing a reply to your letter, without yet knowing whether I shall make you wait for it long or send it at once. For all the goodness of heart you find in me, I confess I am not much troubled about what would become of your thoughts if I kept them from coming to me; they will go, whenever you like, as they did before we were acquainted. If I did not fear an air of affection (1) and false modesty, I would say some further very true things on the subject.
 
 You are not the first who has regretted that I am not a man; I have often regretted it myself. Not that it is at all certain I should be so admirable a man, but I should apparently be a less misplaced creature than I appear at present. My situation would give more freedom to my tastes; a sturdier body would serve an active mind better… One must think that nature is wise, and try to fill well the part she has given us, whatever it may be; that is the only thing that is ours to choose. Someone wrote to me the other day: "I beg you, do not become an amiable man." I believe, however, that it would be permitted me, but on condition that it did not prevent me from being an estimable woman.
 
@@ -354,7 +354,7 @@ I cannot console myself for your letter, full of pretty things no doubt, deliver
 
 Z., this 26th of October.
 
-(R. 24)
+(R. 24a)
 
 My mother has written a terrible letter to Perponcher: he thought he must, in conscience, meddle no further, and has brought me back my letters; here they are. I am vexed at this delay. The one I wrote to my brother-in-law is not very fit to be sent to you; no matter, I neither want to nor can write another. I have no other regret over the unhappy affair than your burned letter, for my mother has not spoken to me of anything since, has shown me no resentment; she was also on the best of terms with Perponcher during his stay here. Write to me, everything will be repaired. Adieu for a very long time.
 
@@ -555,7 +555,7 @@ I am delighted to see you a little more disposed to happiness. Bentinck told me 
 
 Mme Hasselaer puts up with fools, and in that I envy her, but she does not confuse them with people of wit; she knows how to ask and answer, but she much prefers to find people who understand and who answer.
 
-(1) D'Hermenches, suffering from an eye, was then wearing a bandage; [his] family possesses a portrait in which he is shown with this accessory. [Godet's note; the start of the note is damaged in the OCR]
+(1) D'Hermenches, suffering from an eye, was then wearing a bandage: his family possesses a portrait in which he is shown with this accessory. [Godet's note]
 
 She is not false, she is not dissembling; with the public she is polite and prudent; with her friends she is trusting and sincere. To think of her as mediocre is not to know her.
 
@@ -612,7 +612,7 @@ You play with Mme de Boufflers, with the fine ladies; I play with my mother, who
 
 …It is certain that few things could afflict me so much as renouncing your letters; it is far more than a flower that you give me, it is the fruit of my profound admiration for you, it is the price of my esteem, my respect, my attachment; it is the wages of the preference I give you over all my other connections; it is the remedy for the mortal grief I have at not being able to live with you. How you offend me by suggesting means of receiving other well-written letters! How little you know me!… That persiflage which so many people make much of under the title of pretty things is unworthy of me if the heart does not bear all the cost of it, and my heart could not be for Agnès and then for Mme de Boufflers.
 
-…You make my mouth water by speaking to me of that river at your feet. Why can I not go and shelter you from all those mornings that frighten you!
+…You make my mouth water by speaking to me of that river at your feet. Why can I not go and shelter you from all those mastiffs that frighten you!
 
 M. Boswell asked me for a letter for Voltaire; I sent it to him; he told me he was going that very day to see you; I envied him greatly, and since then he has not given me a sign of life.
 
@@ -703,7 +703,7 @@ quite ill. When I am much distressed over something, nothing shows on my face, b
 You are a great deal subtler than I; yet I am not stupid enough not to understand all this. You are not so bored at The Hague as you say: boredom for boredom, you would have stayed a couple of days more at Utrecht; and in the evenings you would have come to Zuylen. The beauties of style have some part in your complaints and your wishes; I shall not be so easily their dupe, and when my occupations or my pleasures prevent me from writing to you for five or six weeks, I shall not think you dead on that account. So much the better; it is very fortunate that Utrecht, where likewise you can stay only a few days, has fewer charms, and The Hague less horror, than you
 say; but in future be sincere, do not speak to me any more of that life so insipid, so sad, that you lead far from me and that has such great need of the relief my letters give you. Come, confess frankly that there is only half of it true in all this!
 
-I thank you for the acquaintance you have made me form with M. de Bellegarde. He is truly very agreeable. I am charmed with him; tell me what he says of me. It is not very likely that he wants to marry me, and I do not know what my parents would say; but for my part I find that to be the wife of an honest man, a man of wit, a man of the world, who travels, who likes good company, who has birth and property, would be a very agreeable thing. My intention is to be an honest wife, but there are a hundred thousand husbands with whom it would be so difficult for me that there would be no answering for anything. God keep me from a fool! God keep me from a jealous husband, unless I love him to madness! It is remarkable that jealousy, when it is altogether unjust, neither inconveniences nor offends. At this moment I would marry the marquis with a good heart, I should please him, I should amuse him, I should be well worth a mistress and no more embarrassing. He has a good many years more than I; but we should sit up late, we should play trios…
+I thank you for the acquaintance you have made me form with M. de Bellegarde. It is truly a very agreeable one. I am charmed with him; tell me what he says of me. It is not very likely that he wants to marry me, and I do not know what my parents would say; but for my part I find that to be the wife of an honest man, a man of wit, a man of the world, who travels, who likes good company, who has birth and property, would be a very agreeable thing. My intention is to be an honest wife, but there are a hundred thousand husbands with whom it would be so difficult for me that there would be no answering for anything. God keep me from a fool! God keep me from a jealous husband, unless I love him to madness! It is remarkable that jealousy, when it is altogether unjust, neither inconveniences nor offends. At this moment I would marry the marquis with a good heart, I should please him, I should amuse him, I should be well worth a mistress and no more embarrassing. He has a good many years more than I; but we should sit up late, we should play trios…
 
 You see well that I am mad; do not answer me in the mad tone; tomorrow I shall resume my seriousness. For the rest, all this is very sensible, my heart in writing it is guilty of nothing; but between sensible and decent there is a great difference. Adieu, monsieur; I hope that in two or three years we shall see each other again for a quarter of an hour. Adieu.
 
@@ -888,7 +888,7 @@ When you write to my father, send at the same time a letter for me to Mme Geelwi
 
 Tell your friend (if that is not too fine) that he is not to make wishes to be anything other than what he is; I should hardly care, I think, to be the wife of a god or a king, whereas I should be very glad to become his. Yes, tell him so, whatever happens; I want him to know that I am flattered by his choice, grateful for his feelings, that I have been charmed by his wit, and that I take your word for his heart. His letter gave me great pleasure; I reread it three or four times, always looking in it for the expressions of tenderness, and seeing them again with even more joy than those of admiration; it is a sign, it seems to me, that I shall love him very much if I become his wife, for I have always found intolerable the thought of a husband who would love me with passion and whom I should hardly love.
 
-No doubt there is pleasure in being very rich, but it is one of the pleasures I could best do without. What cures one of that fancy is to see what sort of people are rich, to see most often avarice beside treasure, bad taste beside gilding, the ugliest Jewish women decked in the most beautiful diamonds. Soon all that we might have in common with the Croesuses ceases to seem to us worthy objects of our vanity; we make ourselves vanities of quite another kind. The marquis and I would be, I believe, agreeable enough not to need to be very opulent. Fools do well to have outriders, six prancing horses and a gold coach; one is amused to see them in the avenue, one forgets how they will bore one in the house; if they came alone on foot, it would not be open to them. See what a difference when your friend and his wife went to pay a visit! As we know how to talk in company, we have no need to play high. As we know about elegance, we have no need of profusion.
+No doubt there is pleasure in being very rich, but it is one of the pleasures I could best do without. What cures one of that fancy is to see what sort of people are rich, to see most often avarice beside treasure, bad taste beside gilding, the ugliest Jewish women decked in the most beautiful diamonds. Soon all that we might have in common with the Croesuses ceases to seem to us worthy objects of our vanity; we make ourselves vanities of quite another kind. The marquis and I would be, I believe, agreeable enough not to need to be very opulent. Fools do well to have outriders, six prancing horses and a gold coach; one is amused to see them in the avenue, one forgets how they will bore one in the house; if they came alone on foot, it would not be open to them. See what a difference when your friend and his wife would go to pay a visit! As we know how to talk in company, we have no need to play high. As we know about elegance, we have no need of profusion.
 
 To pass myself off as the most reasonable and most useful wife is what my conscience does not allow. Sometimes I shall prevent extravagances, as you say one would have to do, but sometimes too I shall propose them. A journey to Paris, reasonable or not, I should not refuse, for example. I have wished for it for a long time. What would perhaps cool this desire a little, if I were the marquis's wife, is that he is too great a lord, and his relations have too fine names; one would perhaps have to conform to their fashionable manner, and I do not like the great, nor fashionable manners, nor conforming. My passion would be to see Paris on foot and in hackney coaches, to see the arts, the artists and the artisans, to hear the common people talk and la Clairon declaim. By pure chance I should make a few acquaintances who would please me, a few others who would make me laugh; I should pay dearly for lessons from Rameau; and a week before my departure, to see a bit of everything, I should make the acquaintance of the hairdresser and of fashionable society. If I ever made such a journey, would you like to be of the party? But no, the great ladies would recognise you.
 
@@ -1238,8 +1238,7 @@ I took advantage of the mood in which I had put him to weaken his chief objectio
 
 My father would have liked to yield; he said to me, "That is enough for today," in a soft, uncertain, tender tone. I stayed lying down. My mother came a little later. She thought me ill and came meaning to help me; but finding me well, calm, with an air of hope, she hardened, and after a long silence, which unfortunately I had tried to break, she distressed me deeply. When she saw me weep, she was vexed; but I see that I was mistaken on the first day.
 
-That is where we stand; I shall still do all I can; if nothing succeeds, it is that my father and mother cannot consent without failing their principles and spoiling their own happiness: in that case I ought no longer to wish for success. From this moment it would be an unworthiness of which you would not wish to find me capable, and of searching…
- seeking with you some new means: that is over. If you or the marquis wish to attempt something now or after some time, you are the masters, but I can no longer meddle in it.
+That is where we stand; I shall still do all I can; if nothing succeeds, it is that my father and mother cannot consent without failing their principles and spoiling their own happiness: in that case I ought no longer to wish for success. From this moment it would be an unworthiness of which you would not wish to find me capable, and to seek with you some new means: that is over. If you or the marquis wish to attempt something now or after some time, you are the masters, but I can no longer meddle in it.
 
 If I am refused, at least I shall become freer, and I promise you that at any price I shall go and spend some time at my sister's at the beginning of winter.
 
@@ -1498,6 +1497,8 @@ Engage the marquis to be sensible at all events: eight days of regimen give him,
 
 There is no man or woman to whom I write as to you, with whom my letters follow my mood so naturally; I know you always understand me, and you love me too much ever to despise me, whatever I may say. Besides the pleasure of abandoning without reserve the thoughts of my mind and the movements of my heart to your eyes, I find probity in it. The marquis knows me only through you, you know me almost only through my letters: in them I want to appear as I am, and if you were to say to me one day: "You are too uneven, you are too lively, you are too sensual, etc.; I cannot give you as a wife to my friend…" I should perhaps be humiliated, but I should not repent of my frankness. Besides, it is far less to this motive of probity than to the pleasure of confidence that you owe it; and if this fine motive ceased, the frankness would not cease.
 
+…
+
 I admire heroes and martyrs as I ought, but I find it dangerous to put oneself in the case of needing to be one for a long time. I am afraid one tires of being strung up so high, tires of these painful and sublime virtues, and that after applauding oneself for them for a while, one rests by abandoning them. They say that a half-philosopher of a carter, who wanted to make himself master of his passions, finally won from himself the point of passing a tavern without drinking brandy; but he had hardly gone ten paces when he turned back, saying: "That effort well deserves a glass." It is a Dutch tale, of which the translation is a little weak.
 
 Goodbye, d'Hermenches, goodbye. Let us never have to blush. I hope you have no need to be a martyr, to be a hero, or that you always know how to be one; I leave you the pains and the honour of it; ask of me only the permissions I ought to give; if it is a kiss you wanted, I would let it be taken.
@@ -1648,7 +1649,11 @@ Tuesday after breakfast.
 
 I was not so calm after receiving your last-but-one packet, that letter in which there is no question but of you, of your lady friends, of your principles. I was so occupied by it for two days that I was incapable of doing anything with the slightest attention.
 
+…
+
 But in truth these discussions are dangerous: reason argues, but the heart softens and the senses catch fire. One never believes more firmly than when one does not know why, M. Brown (2) said the other day. But I think women are never more virtuous than when they do not know why. My sister certainly does not know why there was harm in my undressing; yet she holds to decency more than I hold to virtue.
+
+…
 
 (2) Robert Brown, pastor of the English Church at Utrecht. He stayed at Geneva in 1760 and 1761, and signed the preface of the *Lettres critiques d'un voyageur anglais* on the article "Genève" by Jacob Vernet. This intervention by Brown irritated Voltaire, who treated him very discourteously in a note to the *Guerre de Genève*. (See Eugène Ritter, "Voltaire et le pasteur Robert Brown", in the *Bulletin de la Société d'histoire du protestantisme français*, March-April 1904.) The name of Brown will be met again further on. Connected with the Tuyll family, he was for Belle a sure friend and confidant.
 
@@ -1710,7 +1715,9 @@ You will love my cousin even better when you know that he loves me with passion;
 
 Statira's latest instalment has more fire than the first; it gave me great pleasure (2).
 
-The marquis's verses are charming at times for the idea, the rhyme lends itself with good grace, but the cadence will not join the party. Let him leave the Phrynés and the Laïses alone! If ever… I shall pay him well for those privations. His letter gave me a real pleasure, I am touched with esteem and gratitude; it will depend only on destiny whether I am touched by a more tender love.
+…
+
+The marquis's verses are charming at times for the idea, the rhyme lends itself with good grace, but the cadence will not join the party. Let him leave the Phrynés and the Laïs alone! If ever… I shall pay him well for those privations. His letter gave me a real pleasure, I am touched with esteem and gratitude; it will depend only on destiny whether I am touched by a more tender love.
 
 (2) A page of criticisms follows, which we omit.
 
@@ -1848,7 +1855,7 @@ You are mistaken again about Mme Hasselaer: it is not at all because you lack a 
 
 I give up to you the tone of Mlle de Mauclerc, some of her phrases, the gestures of her eyes; it is German twisting, it is Mme de Boetselaer with less knowledge of the world; but that she has a just and fine mind, the happiest sallies and an excellent heart, you may take on my word. You might see her twenty times without seeing any of it; she does not care to appear amiable in company; she dreams there, or is content to listen.
 
-There is, I think, a certain fault to which very sensitive women are subject when they are respectable women: it is a certain languor, an interest so delicate, so detailed, in everything that concerns their friends and relations, emotions, anxieties; it takes a double dose of taste for all this to be agreeable and not look like affectation and simpering. I remember that at Geneva so many women talk of sensibility! I said so the other day to a Genevan lady, who understood me very well and told me of some circles where people were so sensitive. Mlle de Mauclerc has too much wit for these follies; yet she too belongs to the class of sensitive and respectable women.
+There is, I think, a certain fault to which very sensitive women are subject when they are respectable women: it is a certain languor, an interest so delicate, so detailed, in everything that concerns their friends and relatives, emotions, anxieties; it takes a double dose of taste for all this to be agreeable and not look like affectation and simpering. I remember that at Geneva so many women talk of sensibility! I said so the other day to a Genevan lady, who understood me very well and told me of some circles where people were so sensitive. Mlle de Mauclerc has too much wit for these follies; yet she too belongs to the class of sensitive and respectable women.
 
 You do not want the sort of talk we complain of to have come from France; and I maintain that it did, and I fancy I see its origin in the old chivalry, in which gallantry had such a part. The tone of this gallantry has changed with manners, but it has not ceased to be the silliest thing in the world. Look at Saint-Evremond, at the letters of Chaulieu, the letters of Fontenelle! It is certain that French platitudes become a hundred times flatter in Dutch mouths. But, believe me, without the French we should never have thought of joking for half an hour over an equivocal word to which the one who said it attached no meaning and to which the woman it is said to does not want a meaning attached; we should not talk so much of conquests, of jealousies, and so on; a woman who does not care to be loved would not say a thousand things about the passion of a man who does not love her. These light remarks that have neither
 
@@ -1856,11 +1863,17 @@ You do not want the sort of talk we complain of to have come from France; and I 
 
 head nor tail, neither reason nor likelihood, would never have entered our thick heads, but for the French. Mme de Tuyll (1) told me that at Spa she was in despair to hear General de Chabot, a rather inhuman warrior who had passed the age of being a handsome man, talking for ever of the power of women, and to see him always playing the lover. I am convinced that this is not the best tone of France; but, without prejudice, believe that it comes from there, and that she sends us plenty of other faults which, grafted on our own, do us as much harm as her fine manners and her hairstyles do us good.
 
+…
+
+…
+
 (1) Her mother.
 
 Emptying my casket, I saw this come out of it; I am sending it to you.
 
 I have re-read the monologue, and found that there was some injustice in my criticism: it is not (except at the end) connection that the ideas lack, it is body, it is strength; it remains certain that the monologue does not please me, and that I love you none the less for not writing fine monologues; I care little how you talk alone, provided you talk well to me when we are together.
+
+…
 
 ## Letter 52 (R. 78)
 
@@ -1944,13 +1957,19 @@ Instead of reproaches and apologies, my mother and I burst out laughing when we 
 
 This winter, at Utrecht, I shall see as few people as I possibly can, but when I do see any, I shall try to overcome my distaste, to amuse, to please, in order to soften ever so slightly the shafts of blame that will be flung from all sides at my conduct if I marry your friend. They will always say it is unpardonable, but I should like them not to poison my feelings, I should like a thousand voices not to cry in unison that I have neither religion, nor principles, nor attachment to my parents. I shall try to remember this motive for a forestalling politeness at The Hague too. I shall pay my court a little to Mme de Degenfeldt. She is said to be a good friend, and her talk has credit with a quantity of people.
 
-"The Countess of Nassau has given birth; people laugh, people chat. For my part I see nothing certain in it except the pleasure of having a child, for a woman who has only an old fool of a husband; and without spoiling the feeling that makes me share her joy with vague conjectures, I shall go and congratulate her with a good heart. I rather like this woman, and I do not know why; her dissertations bore me, her curiosities are a burden to me, I am assured she is not at all my friend though she pretends to be, and with all that she interests me. What would be singular in her, supposing she is a gallant, is that she has none of the faults or any of the charms that ordinarily accompany gallantry. No jealousy, no tittle-tattle, no nonchalant forgetfulness of self, so dangerous but so amiable; she has a stiff mind, she holds forth, she subdivides, she talks politics in a tone that seems to attest that she does not know how to talk of love. But this is too much talk of a woman who probably does not interest you at all. Let us talk of your affairs.
+The Countess of Nassau has given birth; people laugh, people chat. For my part I see nothing certain in it except the pleasure of having a child, for a woman who has only an old fool of a husband; and without spoiling the feeling that makes me share her joy with vague conjectures, I shall go and congratulate her with a good heart. I rather like this woman, and I do not know why; her dissertations bore me, her curiosities are a burden to me, I am assured she is not at all my friend though she pretends to be, and with all that she interests me. What would be singular in her, supposing she is a gallant, is that she has none of the faults or any of the charms that ordinarily accompany gallantry. No jealousy, no tittle-tattle, no nonchalant forgetfulness of self, so dangerous but so amiable; she has a stiff mind, she holds forth, she subdivides, she talks politics in a tone that seems to attest that she does not know how to talk of love. But this is too much talk of a woman who probably does not interest you at all. Let us talk of your affairs.
+
+…
 
 You have no chains at The Hague, you say, but snags. If one can be content with snags, it is a great happiness not to have chains; life is sweeter for it, the soul more even and more free; to amuse oneself is worth much more than to attach oneself, for anyone who does not think himself dead when he is without passion. For the rest, you are very good to read what I write on a thing I see only from some sides.
+
+…
 
 I write badly, the pen, the ink, the head refuse; only the heart carries itself very naturally to loving you, and wants me to tell you so. Adieu, d'Hermenches, adieu.
 
 I am charmed by what you tell me of your son. Indeed he is far from losing his time, and you are right to put off his departure.
+
+…
 
 ## From Constant d'Hermenches to Belle
 
@@ -1958,11 +1977,11 @@ The Hague, this 1st November [1764].
 
 I could not see your father: I went to look for him, he did not receive me, he sent to my house only a footman with a card… He has shown himself neither at the theatre, nor at a concert, nor at a parade, nor at an assembly. Yes, the Tuyll are worthy people, but they are very cold, very sad, very wild, and, I think, a little imbued with their virtues and their nobility: with that one often finds oneself far from the air and manners of the noble. I confess it to you, and I say it on the occasion of Mme de Degenfeldt: as much as I honour and respect every virtue, so much do I detest that stiffness and that gravity affected by the professionally virtuous; they drive one back towards vice: what good did Cato do in his century? He made himself laughed at and perished miserably, like all his adherents.
 
-I supped yesterday at your sister's; her husband absolutely wanted it. La Sarraz and Obdam were there. I made her the pleasantry of saying that it was a convocation of roués. This supper was going to grow languid; I crowded on sail, and they warmed up. La Sarraz, who, all things counted, is the most agreeable man in The Hague, fell into close-stool talk, for that is the ordinary pivot of his gaieties, through a habit picked up with the royal princess. When we had laughed a little, I pushed the talk to good things: we spoke of literature, morals, illnesses, death; we came back to amusing things, and always La Sarraz in his pot. Your sister laughed at the filth, but blushed with anger at the innuendoes. All that interested me, because she is your sister… We drank to your health, I asked your sister's permission for it, she blushed. At last, I broke up the assembly… Colonel Prévost, a great braggart by trade, but a very good man, had not a word to say (1).
+I supped yesterday at your sister's; her husband absolutely wanted it. La Sarraz and Obdam were there. I made her the pleasantry of saying that it was a convocation of roués. This supper was going to grow languid; I crowded on sail, and they warmed up. La Sarraz, who, all things counted, is the most agreeable man in The Hague, fell into close-stool talk, for that is the ordinary pivot of his gaieties, through a habit picked up with the royal princess. When we had laughed a little, I pushed the talk to good things: we spoke of literature, morals, illnesses, death; we came back to amusing things, and always La Sarraz in his pot. Your sister laughed at the filth, but blushed with anger at the innuendoes. All that interested me, because she is your sister… We drank to your health, I asked your sister's permission for it, she blushed. At last, I broke up the assembly… Colonel Prevost, a great braggart by trade, but a very good man, had not a word to say (1).
 
 I supped on Sunday and Tuesday with your cousin…; it is not possible to be so awkward and almost sullen; but I find graces in it because of what you have taught me about her: her awkwardness is only ingenuousness and absent-mindedness. But the others do not judge so. I raised her as much as I could, but I have ceased to be her knight to avoid the flat railleries, and also for want of things to say to her, for she supplies nothing at all. At the Duke's ball she was badly dressed; she lacks bearing. But she is beautiful, and she has a very noble and honest look. Today I dined with her sister, who says nothing either. What are all these Dutch women, then! If they have not drunk seven or eight glasses of red wine, they can scarcely articulate. And the Tuyll are sober. And you, Agnès, what milk did you suck? You are the vampire of all the souls of the inhabitants of this country; it is a divine fire that inspires you. Your brother too is without vivacity. But I love them all for the nobility of their feelings and for the love of you, who are my idol.
 
-(1) See Alb. de Montet, *Dictionnaire biographique des Genevois et des Vaudois*, art. Prévost. This is probably Augustin Prévost, or perhaps his brother Marc: both served in Holland, then in England. They were brothers of Mlle Prévost, who was Belle's first governess.
+(1) See Alb. de Montet, *Dictionnaire biographique des Genevois et des Vaudois*, art. Prevost. This is probably Augustin Prevost, or perhaps his brother Marc: both served in Holland, then in England. They were brothers of Mlle Prevost, who was Belle's first governess.
 
 [He declares that he does not want to make an effort to become famous.] Let fortune, if she wishes, come and find me in the corner of my fireside.
 
@@ -2056,7 +2075,7 @@ This 28th [November 1764], at midnight.
 
 I repeat it, I do not know how to speak to you as I know how to write to you. It is a man I see before me, a man to whom I have not spoken ten times in my life: it is natural to be disconcerted and not to dare utter certain words that decency seems to proscribe, or that blushes at least are accustomed to accompany. Very well, let us write. All my talk has been sincere; I do not know whether Pallandt loves me and whether he would want to marry me;² I do not know, supposing he did, what I should want. Comparing what I have seen of him with what you tell me of the marquis, my happiness with your friend would be far more assured, my days more tranquil, my liberty greater. On the other hand, my parents' joy would be dear to me; public approval, though far less precious, would not fail to make an impression on my heart, a slight impression however, too feeble a compensation for the least degree of happiness. But let us leave this comparison, which perhaps will never be necessary and whose result I do not know; for the moment the question is only of a reflection independent of Pallandt and of all the lovers I may have.
 
-When forty-seven³ was named, I found that the difference of age was too great. Say what you like, d'Hermenches, I have senses, my desires cannot be mistaken about that; in ten years I shall perhaps still have them. I shall want then, as I would today, while preaching the immortality of the soul, to caress my disciple, to receive caresses as the price of my sermons, and after announcing the pure joys of heaven, to experience the pleasures of earth. You say your friend is younger than I have heard said: I believe you, and you could easily clear up this doubt, if any doubt remains to me. But can you reassure me against the horrible consequences that libertinism can have on a wife and children? I am quite persuaded that your friend is too honest a man to expose me to them, if he thought he had reason to fear them; but for some time various chances have taught me things on this subject that make me tremble. Forgotten ills that were thought cured!… Children bringing them into the world!… At Utrecht a beautiful woman, still young, died in a state that no one dared describe to me; it was from her father, they say, that she had this poison. Another woman, sickly at birth, cured, as was believed, in her childhood, too virtuous to be suspected by her husband, gave him this horrible disease; he is dead or dying; they have children, and one trembles for them. It would be dreadful for me to fear for my own; perhaps my sufferings would not be limited to fear alone, perhaps I should see them unhealthy, languishing…
+When forty-seven³ was named, I found that the difference of age was too great. Say what you like, d'Hermenches, I have senses, my desires cannot be mistaken about that; in ten years I shall perhaps still have them. I shall want then, as I would today, while preaching the immortality of the soul, to caress my disciple, to receive caresses as the price of my sermons, and after announcing the pure joys of heaven, to experience the pleasures of earth. You say your friend is younger than I have heard said: I believe you, and you could easily clear up this doubt, if any doubt remains to me. But can you reassure me against the horrible consequences that libertinism can have on a wife and children? I am quite persuaded that your friend is too honest a man to expose me to them, if he thought he had reason to fear them; but for some time various chances have taught me things on this subject that make me tremble. Forgotten ills that were thought cured!… Children, to bring them into the world with them!… At Utrecht a beautiful woman, still young, died in a state that no one dared describe to me; it was from her father, they say, that she had this poison. Another woman, sickly at birth, cured, as was believed, in her childhood, too virtuous to be suspected by her husband, gave him this horrible disease; he is dead or dying; they have children, and one trembles for them. It would be dreadful for me to fear for my own; perhaps my sufferings would not be limited to fear alone, perhaps I should see them unhealthy, languishing…
 
 You feel well that this idea is cruel. If, when you see the marquis, you could require that he recall all the adventures of his life, that he examine rigorously whether he, I, my children, would have nothing to fear… We shall see, it needs thinking about. You would never console yourself at seeing me unhappy. Goodbye, I want to sleep tonight and to see you tomorrow.
 
@@ -2194,6 +2213,8 @@ Good night. I shall finish another day. A thousand compliments to the marquis. M
 
 The two pages I wrote you yesterday cost me several hours of sleep; to be occupied after midnight with one's friend and one's lover is far worse than coffee.
 
+…
+
 You speak of Mme de Degenfeldt. Her merit does not enthuse me; she seems to me cold and haughty, and haughtiness always drags a good many pettinesses after it. I think as you do that she needs the insipidity of the other women of The Hague to be much admired; I think too that without that little air of royalty she gives to her house, and her suppers, and her titles, and her fortune, she would not receive all the distinctions that are granted her. But do not overdo anything, do not be unjust, and acknowledge that she has discernment, good breeding, and as much wit as conversation requires. They say she has uprightness, that she is a sincere and constant friend; in any country that would be esteemed. I was not made, it seems to me, to please her; yet, besides the friendship she showed me at The Hague, she wrote a thousand obliging things about me to Mme de Nassau, a letter full of praise. I am not only grateful for it, but it does her credit in my mind: it proves that she can make do with a little less respect and a little more freedom. Truly, I find her very amiable; the haughtiness I spoke of, I have only by hearsay; I have only ever seen her very polite. One day, thinking she had hurt me, she wrote me a note and made her apologies with the best grace in the world.
 
 One reports to a friend, you say, what his friends think of him. Here is what General de Maasdam said, in his abrupt way:
@@ -2246,7 +2267,7 @@ Let us be humble, d'Hermenches! We are very weak; those who have a great deal of
 
 Your friend is mad this morning, overwhelmed with the blackest vapours, hoping for nothing, wishing for nothing, detesting everything. I run to my master's. I play the harpsichord, a trio made for the cello; a bad violin accompanies me. I find a few bars in this trio, or rather a few sounds, a few notes, that ravish me; my senses and my heart are moved, softer tears moisten my eyes. I take up again the idea of pleasure and happiness.
 
-(1) She always writes *hypoeondrerie* [sic, for *hypocondrie*].
+(1) She always writes *hypocondrerie(s)* [sic, for *hypocondrie*].
 
 (R. 89.)
 
@@ -2276,7 +2297,11 @@ Do you say in earnest that Obdam is the only one you could marry? Seriously, Agn
 
 I devoured your letter, I reread it, and I take up my pen. God be praised for the harshness of zeal with which I explained myself! The impression that was grieving me is destroyed. When one loves little, suspicion is bearable; let it be kept, let one not risk ceasing to love at all. But when one loves a great deal, nothing must be dissembled, everything must be probed to the bottom, condemned, fumed over, questioned.
 
+…
+
 The article on Mme de Degenfeldt made me laugh a great deal. So you absolutely want me to be as disapproving as you are? I have only too much disposition that way already. The people I know closely so rarely give me the pleasure of approving, I am ordinarily so bored by it, so disgusted, that I like to believe in merit in those I hardly know and who have its appearances: it is an illusion that pleases me until further notice. The notice has come; you, who know Mme de Degenfeldt, deny her discernment, sincerity, constancy, the friendship for which others praise her; I believe you, I submit.
+
+…
 
 I saw very well that good form, and the desire to see my wit vassal to her suppers, to receive liege homage from it, counted for a great deal in the countess's welcome. But I profited by that vanity, I was glad to profit by it, and I always found it better taste to receive me because I pass for having wit than to send me away because of it, which is done every day.
 
@@ -2413,9 +2438,11 @@ Lille, 15 June [1765].
 
 I have begun more than one letter for you, my dear d'Hermenches, but they were never fit to be continued…
 
+…
+
 Bellegarde was eight days at Utrecht; we saw each other fairly freely each day for a little while. We were quite strangers to each other, and yet we spoke with confidence, and yet there reigned between us a certain ceremony, and yet we pleased each other and we loved each other. You know us well enough to imagine how all that went together. Another time, I hope the marquis will be a little less polite; then I shall be less reserved and more at my ease. I believe that by nature I am not polite; except with the likes of M. Spaan, whom I mock while complimenting him, politeness constrains me, it is a balance in which I have trouble holding myself.
 
-With the marquis I danced a little on the rope, body straight, all my movements measured; no risky gambols, no absent-mindedness, no brusqueness, no outbursts of gaiety, no very caressing tones: we were too polite. Only on the last evening did I begin to take on my ordinary gait. It is true that we did not see each other long enough at a stretch to grow very familiar: our least constrained meetings were at the kermesse (3), where my brother, who accompanied us, left us discreetly to talk. But one must be more familiar than we were to make much of these tête-à-têtes in the midst of a crowd; there were a hundred things I did not dare say to him, nor ask him, a hundred others for which I was meditating the exordium; once again, we were too polite.
+With the marquis I danced a little on the rope, body straight, all my movements measured; no risky gambols, no absent-mindedness, no brusqueness, no outbursts of gaiety, no very caressing tones: we were too polite. Barely, on the last evening, did I begin to take on my ordinary gait. It is true that we did not see each other long enough at a stretch to grow very familiar: our least constrained meetings were at the kermesse (3), where my brother, who accompanied us, left us discreetly to talk. But one must be more familiar than we were to make much of these tête-à-têtes in the midst of a crowd; there were a hundred things I did not dare say to him, nor ask him, a hundred others for which I was meditating the exordium; once again, we were too polite.
 
 (3) *Kermesse*: a fair, from Dutch *kermis*; Godet prints the French form.
 
@@ -2437,7 +2464,11 @@ The marquis's playfulness is amiable, his gaieties are charming.
 
 You did not know, you say, whether you were writing to a *dame* or a *demoiselle*: how, in your opinion, should I have managed to become a *dame* in so short a time? Know that I am a *demoiselle* as much as one can be, almost too much to my taste. I am as yet neither a promised woman nor a refused one; sometimes I am vexed, sometimes I am very glad.
 
+…
+
 You made so much of a sister of the Comte de Saxe who professed Protestantism freely, according to you, in the middle of Savoy! One single little circumstance overturns all the proofs one might draw from that: she is a Catholic. It turns out that Bellegarde did not know at all whether he could have me for a lawful wife in his country, whether my children could inherit. My father wrote him a polite letter the day before yesterday to say that before going further this point would have to be cleared up; a week earlier I had already written him the same thing, specifying clearly each of the articles on which he should consult well-informed people. Your friend has not as much method as good faith. I should much like it if there were no need of dispensations; if there is need, we shall have to move heaven and earth to obtain them.
+
+…
 
 The marquis has sent my father his mother's marriage contract, nearly a hundred pages long, I believe, and which I suspect he has never read: it carries eight hundred thousand francs of dowry, of which he says he is the sole heir; I suppose he is heir by right, not in fact, and that the dowry no longer exists, for in the statement of his property not a word is said of it. My father thought as I did, did not understand at all of what use this document could be, and never speaks of it except laughing. This contract has done good by its very uselessness; for when one laughs one is disposed to be content, and when one sees that people understand nothing of the affairs they have to treat with us, I do not know how it is that one grows fond of them and wishes to make those affairs turn out as they desire: their incapacity seems to charge us with the care of their interests.
 
@@ -2446,6 +2477,8 @@ My father seems to me quite convinced of the marquis's perfect good faith and qu
 I believe all the same that when the affair hangs on nothing but that, my parents will grant what is asked; but if they did not grant the whole at first, they will do enough, I imagine, and give sufficient hopes, that the marquis would be greatly in the wrong to break. I shall never cease to regard my parents as absolutely masters on this point; I hope all the same, as I said, that they will grant without restrictions what is asked, and I shall do for it everything one can honourably do without failing in that delicacy of disinterestedness which is so dear to me. If, against all expectation, interest broke off this affair, I should not want anyone in the world to know it.
 
 There is more romanticism again, you will say: so be it, but this romanticism is part of me; I should no longer exist, or I should no longer esteem myself, as soon as it were destroyed. I know no one who has taken more literally than I all that the philosophers and the novels say about detachment from riches; they made me believe whatever they wished.
+
+…
 
 People never tire of frightening me, or of doing their best at it: I have been told that cold humours [*humeurs froides*, i.e. scrofula or glandular swellings] ran from father to son at Chambéry in almost all families; but, besides my believing it a tale, or at least a great exaggeration, the marquis has no look of cold humours, and what do I care for the others, father to son! However, answer.
 
@@ -2469,15 +2502,17 @@ Do you know that people who, with a great deal of wit, have no cleverness are wo
 
 One fairly good thing is that this foolish law which condemns one to play the tedious part of betrothed for three months has not passed in our province; we should be married like others. I am bored beyond expression, for, by the express order you gave me, I have nothing in my head but this one affair; not the least wit, neither in verse nor in prose. I write only long letters from time to time to Bellegarde; no dissertations at least, but trifles, rhapsodies; one must amuse oneself with something. My activity does not know what to become, I do not even make a little note of music. Keeping my mother company, working a little at the tambour frame, that is my daily round. My sister is a prudish and ill-humoured child; with every bit as much wit and charm as is needed to be amiable, she is very bad company. The days are long, the weeks infinite.
 
+…
+
 What is one to do in these times of boredom! The dearth of amusement is great for me, and while waiting for the marriage, *item*, one must live. Tell me, what do you augur of the permissions, the dispensations? They must be very sure, in very good form, that I am a lawful wife, and my children lawful, without my ever having to change church, for any consideration whatever, for I shall not change.
 
 Mme de Nassau is leaving her husband and coming to live in a house my father is scarcely finished building next to ours at Utrecht.
 
-Adieu then; I am in too bad a humour to love much, but I love you as much as I can.
+I am still in a bad humour; I thought talking to you would make it pass, but not at all. Adieu then; I am in too bad a humour to love much, but I love you as much as I can.
 
 22 August 1765.
 
-## Letter 72 (R. 403*)
+## Letter 72 (R. 103ᵃ)
 
 [August 1765.]
 
@@ -2528,9 +2563,11 @@ Utrecht, 25 November 1765.
 
 To Monsieur de Constant d'Hermenches, Colonel of Eptingue, at Landrecies by Valenciennes.
 
-## Letter 75 (R. 103")
+## Letter 75 (R. 103ᵇ)
 
-I would say much more, but General Eliot and his wife want to take me with them to our Dutch comedy. Long live the English for liberty in manners, for an ease that is not of tone, of air, of convention, that is not a sort of constraint, as with the French, but true ease, true liberty! These people love me, make much of me, want me at their house in England; I speak English like an Englishwoman.
+…
+
+I would say much more, but General Eliot and his wife want to take me with them to our Dutch comedy. Long live the English for freedom of intercourse (*liberté du commerce*), for an ease that is not of tone, of air, of convention, that is not a sort of constraint, as with the French, but true ease, true liberty! These people love me, make much of me, want me at their house in England; I speak English like an Englishwoman.
 
 I shall write to you on Monday, for here they are.
 
@@ -2541,6 +2578,8 @@ I shall write to you on Monday, for here they are.
 ## Letter 76 (R. 104)
 
 Saturday, 6 December 1765.
+
+…
 
 I was telling you of M. and Mme Eliot. The husband distinguished himself greatly in the war on the coasts of France, in Germany, in America, wherever there was fighting. He speaks all languages; he is a very humane warrior, an enlightened, polite, amiable man. He is no longer young, he has just taken his son to Brunswick; he makes much of his daughter, who is here; his children are of the age of yours, but he is ten years older than you (1). I have never seen a husband have attentions more fitting, more agreeable, more becoming toward his wife: she listens to him, admires him, is honoured by his reputation, his knowledge, the approbation he draws everywhere. It is a household very good to see; no insipidity or affectation, no indifference. They like cards and the ceremonial of great companies no more than I, so we get on extremely well together.
 
@@ -2573,7 +2612,11 @@ Do not pity the marquis or his sister too much: you cannot imagine how far my lo
 
 Do not fail to write to Bellegarde at once; cheer him, set his mind back in its accustomed place, do not let him regret me more than eight days. A fine loss, indeed, a woman; there are so many! One is so often embarrassed by them! Perhaps he ought to bless heaven. Tell him all this, and that he should think of it no more.
 
+…
+
 Once more, let us speak of it no more: write to Bellegarde what I have told you, and then let us wait as tranquilly as we can for what the future is preparing for us. If I had to begin my career again, I would aim at some rich man who would not be in the least amiable, and to whom I would not be in the least faithful. Where does my fine delicacy in the matter of marriage lead me? To nothing but a thousand troubles.
+
+…
 
 ## Letter 78 (R. 71)
 
@@ -2581,9 +2624,13 @@ Once more, let us speak of it no more: write to Bellegarde what I have told you,
 
 Good evening; for my part nothing prevents me from writing to you except a heap of Tacituses, Sallusts and dictionaries: I throw them under my table, and with that it is cleared, and I write. I was extremely sorry to know you ill; your letter gave me great pleasure in telling me that you are better, gayer, reconciled with nature, life and society.
 
+…
+
 Let us not dispute about the French and the English; we only half understand each other. You have taken up a little of what I call jargon: "The heart must be the same," you say, "among people of the same stuff": I know no two hearts that are the same, and I do not know what a "same stuff of people" is. My friendship knows no etiquette; it has its ups and downs like my temper, and I have not drawn up my feelings into a code of procedures. So far I think my judgments better than yours, because they are more natural, truer, less subordinated to prejudice and fashion. But, on the other hand, you must not believe me on the pleasures of society, because I am not sociable, I am odd, difficult, without complaisance, and every kind of constraint seems to me a torture. If the praises you sometimes give to certain people and certain customs are not altogether deserved, I feel, on the other side, that my disgusts are often unjust, that is, that they prove nothing for others and have their source only in my own disposition. All is well: you live with the French; it is lucky that you like them. I scarcely know them, I shall apparently never live among them; it is all the same that I do not like them very much. I would certainly like the superior people in France, perhaps more than people of equal merit in any other country, because they are more communicative. But that same communicative bent exasperates me in people of middling merit, who everywhere make up the great number, and I find it dreadful to be pursued by commonplaces, insipidities, trifles, attentions, when I would a thousand times rather read, write, think or sleep in peace. Adieu, my friend; I am asleep; it is better to go to bed than to send you to sleep.
 
 Do you remember that one day at Westerhout, coming back from England, you maintained against Mme Hasselaer the same cause that you fight today? You really lost a great deal in not seeing General Eliot. The one you speak of, who was in our service, died some years ago.
+
+…
 
 The marquis's affair is less desperate than you think: my father wrote to him last Tuesday; it was too late, I think, for Bellegarde to be able to receive the letter. I pointed out to my father that it would apparently no longer find him at Chambéry, and to support my conjectures about the time of his departure, I quite naturally cited a letter I had had from him. My father said only one word of blame on our correspondence, did not scold, and hesitated to write. Yet he was somewhat eager to send the letter composed in his head, which, having noticed, I did not wish to slow a movement that might be good: I changed my mind, I changed my advice. My father wrote, and consulted me very graciously on M. de Bellegarde's address, rightly thinking that I had written it much more often than he. I have not read the letter, but I know that they are dropping the declaratory statements first demanded and that, being perfectly satisfied with the memorandum the marquis sent, they will take me for well and duly married, by means of a dispensation from the pope and a permission from the king.
 
@@ -2594,6 +2641,8 @@ It is always at midnight that I write to you, and I never lay down the pen witho
 (R. 106.)
 
 Monday evening, 27 January [1766].
+
+…
 
 I shall confess to you that the constant opposition fate brings to my plans sometimes pains me, embitters and irritates me; but I am too proud, I claim to be too far above fortune to let any grief show, and I have too many resources in my occupations and my imagination not to be twenty times a day distracted, amused, cheered, and in as good humour as if I could hope for everything I desire. It would be up to me alone to make an advantageous marriage, but I do not want to: I shall give up Bellegarde only at the last extremity, and if I am obliged to give him up, I go to England to Mme Eliot. My fate or my fancy will then lead me as they please.
 
@@ -2641,6 +2690,8 @@ We spoke of many necessary things: he tells me his plans; he would like me to be
 
 The pope and the nuncio were not forgotten; my father still insists on the dispensation. Rome, you say, does not break marriages except when it is asked to, and who would take it into his head to unmarry you? It might very well take someone's fancy to have my marriage declared void, two or three generations from now, in those who would by that means take from the marquis's heirs his goods and lands. If, by omitting the formality of the dispensation, one exposed one's heirs to that, it is quite certain that a dispensation would be needed. We shall see whether it can be dispensed with, whether my father can be persuaded to do without it; if not, we must think only of the means of obtaining it.
 
+…
+
 Adieu, my dear d'Hermenches; I hope that your friends and relatives will die no more in future; for I would like you to have no more griefs, and I would like not to go ages without news of you.
 
 8 May 1766.
@@ -2652,6 +2703,8 @@ Adieu, my dear d'Hermenches; I hope that your friends and relatives will die no 
 I have talked a great deal with my uncle and General Cronstrôm (1) about your son. I spoke well of him, but said that you were vexed at some bad habits, a decisive tone, lack of application; that you wished your friends would take an interest in him, to correct him and give him emulation and advice. They say it is the officers who could render him those services.
 
 (1) He was Belle's godfather, and her cousin.
+
+…
 
 You had given Bellegarde great commissions: a fine choice of exhorter! I watched him prepare his speech. It would be a very good sign if your son had profited by it; that would take admirable dispositions. I know no tone less persuasive in the world. I believe the women he has won were won in advance, and certainly, in his place, I would not count seduction among my sins. As for me, if my imagination had seduced me for him in his absence, his tone would unseduce me. For the rest, although he says he loves me very much, perhaps he used to love a great deal more.
 
@@ -2693,7 +2746,7 @@ Indeed I made inquiries; without naming us, someone wrote to Rome. M. Piccolomin
 
 Yet he had begged me to write to him! If it is to please him that a man who never sees me must have short letters, I would as soon marry the Great Mogul by proxy; and certainly he could as well take an heiress from Africa as me to free his castles of mortgages. If you have good reasons to believe my letters are too long, if he has complained of it, if it is still to come that he thinks me necessary to his happiness, if the overtures displease him, have the goodness to tell me; I shall not wait a year, and all is finished. If not, have the goodness to write to me very quickly that your letter is not very sensible, and put things back as it found them. Adieu.
 
-Zuylen, at an hour of the night, Wednesday 18 June [1766].
+Zuylen, at 1 o'clock in the night, Wednesday 18 June [1766].
 
 19 June.
 
@@ -2702,6 +2755,8 @@ Yesterday I wrote to you in one stroke of the pen all that my imagination wanted
 I wanted to go into town this morning; I would have found there, I think, a letter from the marquis of which I could have spoken to you before sealing this one; but the rain kept my uncle, who would have taken me. So I shall write to you another day what he tells me, supposing that it puts my head back in a reasonable state; but in any case answer me first.
 
 Do not think that it is the state of spinster that I absolutely will not bear for a year; it is the state of uncertainty with regard to the marquis. Still, if this uncertainty were necessary and natural, as it has been until now, perhaps I would bear it: but what a fine reason for delaying, not finding the marquis decided enough or eager enough! That would be far rather a reason for breaking off at once. I am not in the least embarrassed about myself, less than ever now; you must take my word for it. I said yesterday that I had only to marry in Scotland; it is not certain, however, that I would want that husband, or any other, and that, breaking with the marquis, I would say: "If it is not you, then it is your brother I shall marry; it is all the same"; and hurry off to wedlock; it is not all the same. I have attached myself to him; no castle pleases me unless it is in Savoy, and certainly I shall not marry out of despair. A determined, settled celibacy, which was no longer a state of waiting, would suit my humour far better. My brothers, and Horace and Virgil, would be worth far more than a marriage that was not entirely to my taste. You should have seen how abruptly I interrupted a sort of declaration that Charles de Twickel was beginning to me, speaking quickly of something else and appearing not even to have heard. Answer quickly two words, and then let us leave this tedious chapter: if only it were merely tedious, but it is distressing.
+
+…
 
 ## Letter 84 (R. 109)
 
@@ -2990,7 +3045,7 @@ I should be delighted to see the queen otherwise than in a sad and tiring drawin
 
 A few days before my little illness I was at Lady Harrington's assembly. She begs and presses me to stay to supper; I accept, everyone goes away, and I stay with My Lady and her daughter, an officer of a certain age and the marquis of Fitz-James. Lord March was invited, but he was leaving; I said to him: "My Lord, see what a sorry figure a fifth makes here: could I not find some pretext and go home?" He said no, and he stayed. Lord Harrington was not with us; he was supping, I suppose, in his own room with a slight attack of gout. Lady Emily, the second of the daughters, I do not say of My Lord but of Lady Harrington, had made a sign to her lover (whom she was to marry the next day and no longer marries); they had gone out together and we heard no more of them. Do you not think that everything was already taking a strange air? We are invited to pass into the supper room; I stop to look for my fan with General Chomly, the others go out. I wish to go out, the door was shut: I get angry, I pull, I feel that someone was holding it, and I open it, not knowing what this ridiculous game meant. I look fixedly at the gentleman and the lady, and I see that I had no part in this game…
 
-We arrive at last in My Lady's dressing-room. The strange furnishing I saw there! A great, great screen, a worn carpet, old curtains, bad armchairs, two big heavy ugly daybeds, but so many pretty arms, pretty clocks, pretty dolls, handsome caskets, on a table so many rich trifles! Presents, without any doubt presents. I sat down on one of the beds; it was hardened by time and frequent use. We wait a long time for supper. Supper comes, and the talk becomes so equivocal, or, to put it better, so little equivocal, that I did not know where I was: I thought I could not keep too profound a silence. I got up several times, now for my gloves, now for a cloak. At last, at two o'clock, I absolutely insisted on going. I ran as if fleeing; My Lord March ran after me and proposed, and pressed me, to let him take me home; he had a coach, I a chair, and he assured me very seriously, and with honourable intentions, I suppose, that I should be home better and sooner. All that was wanting was for me to accept, to complete the party! I got up several times, now for my gloves, now for a cloak. At last at two o'clock I positively wished to go. I ran as if fleeing; Lord March ran after me and proposed and pressed me to let him take me home; he had a coach, I a chair, and he assured me very seriously and with honest intentions, I suppose, that I should be better off, and home sooner. Nothing was lacking but to accept, to complete the party!
+We arrive at last in My Lady's dressing-room. The strange furnishing I saw there! A great, great screen, a worn carpet, old curtains, bad armchairs, two big heavy ugly daybeds, but so many pretty arms, pretty clocks, pretty dolls, handsome caskets, on a table so many rich trifles! Presents, without any doubt presents. I sat down on one of the beds; it was hardened by time and frequent use. We wait a long time for supper. Supper comes, and the talk becomes so equivocal, or, to put it better, so little equivocal, that I did not know where I was: I thought I could not keep too profound a silence. I got up several times, now for my gloves, now for a cloak. At last at two o'clock I positively wished to go. I ran as if fleeing; Lord March ran after me and proposed and pressed me to let him take me home; he had a coach, I a chair, and he assured me very seriously and with honest intentions, I suppose, that I should be better off, and home sooner. Nothing was lacking but to accept, to complete the party!
 
 The next day I met him and told him that such a supper was good for once, no more. Women here are very reserved and rather sullen in company; the men are used to it. Be a little gayer, a little freer, and they tread on your foot, they squeeze your hand and your arm when you least think of it, and that perhaps from the very first meeting, I mean the elegant ones, the agreeable young men. There are an infinity of different manners in London; and I see only a quarter of them, and guess at only another quarter. Adieu, I must finish.
 
@@ -3263,7 +3318,7 @@ Quick, I want to speak to you and to congratulate you on this little expedition 
 
 I do not decide between Paris and London, but I decide against tyrants, in favour of those men who know how to value their liberty and defend it. My wishes are for you, but against your troop, if you do not make war with Paoli against the sordid Genoese.
 
-I shall write with great pleasure what you ask of me; it will be a little extract from an interesting book that I like, but that I no longer translate. I was very far on, but I wanted to be allowed to change things that were bad, and to shorten others that French impatience would have found stunningly long. The author, though he was at that moment almost decided to marry me, if I wished it, would not sacrifice to my taste a syllable of his book. I wrote to him that I was quite decided never to marry him, and I abandoned the translation (2). If I continue not to be entirely struck down by sadness and the vapours, I shall make you an abridged picture of Corsica and its inhabitants.
+I shall write with great pleasure what you ask of me; it will be a little extract from an interesting book that I like, but that I no longer translate. I was very far on, but I wanted to be allowed to change things that were bad, and to shorten others that French impatience would have found deadly long. The author, though he was at that moment almost decided to marry me, if I wished it, would not sacrifice to my taste a syllable of his book. I wrote to him that I was quite decided never to marry him, and I abandoned the translation (2). If I continue not to be entirely struck down by sadness and the vapours, I shall make you an abridged picture of Corsica and its inhabitants.
 
 (1) D'Hermenches was about to leave for the Corsican expedition, which ended in the union of the island with France.
 (2) It seems that this disagreement put an end to the friendly relations of Belle and Boswell. The work on Corsica was translated and published the following year (1769), at Lausanne, by M. S. D. C. (M. Seigneux de Correvon), under the title *État de la Corse*. Boswell later made a name for himself by his *Life of Samuel Johnson*, the author of *Rasselas*. In it he speaks of his stay at Utrecht, where he had come in 1763 to study law (see the *Encyclopaedia of English Literature*, article "Boswell").
@@ -3398,7 +3453,7 @@ And at the same time I drew the gazette from my pocket and gave it to him. He re
 
 We had to part. The prince did not leave us with pleasure: "Don't you come sometimes to The Hague? Might one flatter oneself with seeing you at Berlin?" The wish to see each other again and the sorrow of parting were expressed many times, and in the most flattering manner because it was the truest manner. He left at last and left me quite intoxicated with my little favour, and enchanted with him; the one naturally increased the other. Truly, it is a great deal to be at once a great prince, a great general so often victorious, and a man of wit and letters, gentle in conversation, polite and amiable. The people of his suite are at ease with him, one sees no constraint among them, and it is claimed that he is cherished in his household.
 
-As I don't suppose you have ever seen him, I must tell you his figure too: it has some resemblance to General Cronstrôm's (do you know that he has just died, my poor cousin, that honest man whom we all loved?). The prince is therefore neither tall, nor handsome, nor pretty; his large fixed, penetrating eyes made mine drop, and mine are not among the most timid. But the tone is so civil that it softens the look; the bearing is so noble and so proud that it heightens the stature; the dress has the air of being found by chance and without any care, rich and the most suitable in the world; the manners are without preparation and such that it would be impossible to find anything to fault in them. So all goes well, and this little figure comes off as well as the finest.
+As I don't suppose you have ever seen him, I must tell you his figure too: it has some resemblance to General Cronström's (do you know that he has just died, my poor cousin, that honest man whom we all loved?). The prince is therefore neither tall, nor handsome, nor pretty; his large fixed, penetrating eyes made mine drop, and mine are not among the most timid. But the tone is so civil that it softens the look; the bearing is so noble and so proud that it heightens the stature; the dress has the air of being found by chance and without any care, rich and the most suitable in the world; the manners are without preparation and such that it would be impossible to find anything to fault in them. So all goes well, and this little figure comes off as well as the finest.
 
 On his return to The Hague he spoke a great deal of Zuylen and of me. A festival was being given on the 23rd: some days before, he told my sister that he did not doubt I would come, that he wished it very much, that he begged her to write it to me and to give me his compliments. There was no way to resist. We arrived, my mother and I, the day before the ball, and as I came to the ball very late, everyone told me that Prince Henry had not ceased to ask for me and to look for me. The Prince of Orange led me up to him, and he rose from his game to say to me every civility possible. You should have seen how surprised the ladies of The Hague were, and how importunate Mme de Bœtselaer found me when the prince spoke to me.
 
@@ -3421,7 +3476,7 @@ After enjoying my favour well again the day after the play, at a great ugly conc
 
 Do you think I admire all the declamation that I find in your letter? No, assuredly. The historical part is truly admirable, but all the insulting epithets that you lavish on Paoli and on the Corsicans are scarcely worth more than Boswell's fanaticism. For a long time I have not argued with you any more, because for nothing in the world would you yield a point or a comma, and you outbid your first assertions in proportion as they are contested. That is not very good, be it said in passing, and our dear Plutarch does not behave so; his judgment is an equitable balance, he never praises or blames without putting counterweights in the scale; even if they are drawn only from his conjectures or from some obscure tradition, he examines them and discusses and weighs them. That is why one reads him with so much pleasure and confidence. So I have not argued for a long time; I let you despise my whole country with all its inhabitants and praise all France with all the French. But this time, to keep silent I would have to be mute. That Barbaggio should be taken and led to France, I am very glad, if it pleases him himself; but that for that, or for any of the things you tell me, I should find the war you are making on the Corsicans just, God forbid! The Corsicans and Barbaggio were free to leave their country, to see Paris and Versailles, without your going to kill them and hang them. Because a dwelling is bad, I shall not go, unless asked, and set it on fire and burn part of the inhabitants; or if that is my way of being just, that of the laws will be to have me hanged.
 
-I was anything but enthusiastic over Boswell and saw much bad taste in his book, but perhaps I had too much esteem for Paoli; you do very well to cure me of it, and I beg you to go on instructing me. But in the sentence you quote: *si seppe che un capitano genovese*, etc., I see nothing ridiculous, nor any proof that he is afraid. Several touches in his conversations seem to me sublime, as they did to Boswell. The care he takes to reserve his influence and credit for important occasions, so that his Corsicans can do without him and grow used to obeying the laws and the magistrates, seems to me, if it is true, of a rare magnanimity, not to say unique; and though you should mock at it a hundred times more, I shall say that Paoli is a great man, or else a man of wit who knows how to counterfeit the great man. *La testa mi rompat* is laughable, and prophetic dreams don't impose on me; but why judge wholesale? Is a man all of a piece? Is one not surely in error when one blames and praises without measure? I greatly admire Prince Henry, but if I could spend a summer at Rheinsberg, as I would so much like to, I would apparently not be speaking to you of him in the autumn as of a perfect man. Do not exhaust your raillery and contempt on Paoli; wait and get to know him well, and judge with moderation.
+I was anything but enthusiastic over Boswell and saw much bad taste in his book, but perhaps I had too much esteem for Paoli; you do very well to cure me of it, and I beg you to go on instructing me. But in the sentence you quote: *si seppe che un capitano genovese*, etc., I see nothing ridiculous, nor any proof that he is afraid. Several touches in his conversations seem to me sublime, as they did to Boswell. The care he takes to reserve his influence and credit for important occasions, so that his Corsicans can do without him and grow used to obeying the laws and the magistrates, seems to me, if it is true, of a rare magnanimity, not to say unique; and though you should mock at it a hundred times more, I shall say that Paoli is a great man, or else a man of wit who knows how to counterfeit the great man. *La testa mi rompa!* is laughable, and prophetic dreams don't impose on me; but why judge wholesale? Is a man all of a piece? Is one not surely in error when one blames and praises without measure? I greatly admire Prince Henry, but if I could spend a summer at Rheinsberg, as I would so much like to, I would apparently not be speaking to you of him in the autumn as of a perfect man. Do not exhaust your raillery and contempt on Paoli; wait and get to know him well, and judge with moderation.
 
 As to the question whether the Corsicans would be happier belonging to France, which you decide so positively, I truly do not know. You would not give them the climate of France, nor the humour of the French, which are their great advantages. As for the rest, one would have to know how they would be treated, whether they would not have judges like those at Toulouse, a greedy and harsh governor, and whether the luxury of some financier's wife would not swallow up the product of their sterile land. All France does not play comedy at Villers-Cotterets and does not give fine suppers in little houses; the provinces are, so it is said, poor and groaning. The King of France's right to Corsica is, it seems to me, the right of the strongest, as the right of the cleverest was the Spaniards' over America; and on the side of morals, the world will be no more grateful to M. de Chauvelin for having civilised the Corsicans than it is to Don Pedro (was he called Pedro? I no longer know) for having converted Montezuma. But what is that to you? Nothing in the world. You are not responsible for the war before God or before me, and all I say of it is only to keep our judgment from going astray, and to engage you to make your commentaries as judicious as Caesar's are said to be, and as admirable as your conduct.
 
@@ -3459,7 +3514,7 @@ Take care, spare the staff in your talk. Give up the pleasure of telling the tru
 
 Prince Henry has had very sweet things written to me. You know he does not lavish them on women.
 
-My mother has been inoculated a second time, and it seems to me that at last she is taking the smallpox. Yesterday I received Sterne's *Sentimental Journey*;¹ I devour it. This evening a provision of porter comes to me from London. Everything is an event for people shut up in the country, who see only trees without leaves, who hear only autumn winds.
+My mother has been inoculated a second time, and it seems to me that at last she is taking the smallpox. Yesterday I received *Stern's Sentimental Journey* (as she spells it);¹ I devour it. This evening a provision of porter comes to me from London. Everything is an event for people shut up in the country, who see only trees without leaves, who hear only autumn winds.
 
 I receive many letters, and I am less bored than another perhaps would be in my place. Besides, it would be a shame to complain when you suffer a thousand times more; but you acquire laurels, I acquire nothing, and in spite of all the best intentions I importune and exasperate my father and mother more often than I satisfy them. Yet what other feeling than filial love makes attempts to enter my heart in this solitude? None! And when that feeling is disappointed, my heart feels as arid as this stripped countryside. Adieu. Be a good father and caress your son, if he loves you.
 
@@ -3528,6 +3583,8 @@ Utrecht, this 19th January 1769.
 
 ## Letter 117 (R. 147)
 
+…
+
 Are you going back to Corsica, to that nasty little theatre of a cruel war, neither very glorious nor very just, it seems to me! I should truly be very sorry, and you may tell me as much as you like that I am wrong and that you are not at all sorry, I shall keep saying the same thing. They say your minister is a great man: it seems to me that I see a thousand things he could do and reform, in which he would show a fine soul as well as great talents, and I should like him to leave these poor Corsicans in peace, and to spare the blood and money of these Frenchmen, so brave and so poor. You will not be of my opinion; no matter, I must judge by my own sight and by the point of view from which these objects stand for me.
 
 I am very sorry that you have not yet received rewards so well deserved in my opinion: they will come; one must be a philosopher meanwhile and ask oneself whether one is happier when fortune sets us higher than when it prevents us from rising, in spite of talents that promised another destiny. One must reread Plutarch as I do and see whether the most elevated men did not always long for more than they obtained; one must see them suffer and die like the others: one reflects and is consoled…
@@ -3561,11 +3618,15 @@ The Hague, the last Friday of March or 1st of April [1769].
 
 Zuylen, this 18th September 1769.
 
+…
+
 In heaven's name, speak no more of bandits and assassins, and leave your gibes at Paoli; all that is not in very good taste. M. de Breteuil too finds it bad that a rebel should be made welcome in this country. As for your tales of assassinations, I see in all that only one thing, long established: that enemies at war kill one another when they can, the French as many Corsicans, and the Corsicans as many French, as they possibly can; they are even, and if I absolutely wanted to be indignant, it would not be against the Corsicans. Someone said: "If we had not taken Corsica, she would have given herself to England; that would have been too much with Minorca, and it would not have suited us to make war on the English for so little." That is the only sensible remark I have heard from your party. You were told to take Corsica, you took it, very well done; in your opinion Boswell exaggerated the merit of Paoli and of the Corsicans, I believe you: are you content?
 
 In our town Paoli was asked rather silly questions, and was made speeches and rendered ridiculous honours, which embarrassed him. Two of my friends who talked with him found nothing striking in his figure, physiognomy or conversation, but everything was good. I did not see him; I was at Spa with my cousin d'Athlone.
 
 We enjoyed ourselves there extremely. I lodged with Mme Thélusson, of Paris, my brother's friend; I was free and content. Mme d'Athlone was much liked; she talks now, and is very amiable when one pleases her. We were always together, with our friend M. de Charrière, when we did not wish to be with everybody; so, not a quarter of an hour of languor or boredom. I made the acquaintance of only two Frenchmen, M. de Serent and the vicomte de Chabot, both amiable in different ways. M. de Serent, seeing that I had been told wonders of him, let himself be wished for and sought after; I was about to give him up when at last he let himself be found a little.² The other's merit had not so great a reputation. But I liked him better.
+
+…
 
 You would like me to leave my hearth. Ah, I should like it too! But how to leave my father! I should have to marry, and how to marry! I should much like to see you, I assure you. We talk badly at present; I do not tell you all I think, nor of half-plans, with their advantages and drawbacks; it is so useless at a distance, one sees things in such a different way! I had my reasons for asking you for some details about the people you had around you, but it is not worth the trouble to detail them and question, because all that is very vague, very uncertain, very uninteresting. Talk to me of yourself. Are you going to Switzerland, or will you have to stay with your new regiment?
 
@@ -3579,9 +3640,13 @@ Talk a great deal of yourself, for as for you, you are interesting and I love yo
 
 ## Letter 120 (R. 151)
 
+…
+
 I can tell you nothing of myself, except that for a month I have taken up my pastels again, forgotten for twelve years, and have made four portraits that are likenesses and well drawn: as for the colouring, it is still very far from nature; six weeks of lessons from a skilful painter would make me a passable painter; it amuses and occupies me. For the rest I am, as always, gay and sad by turns, without reason, rather odd, but a good person all the same, a little more ignorant than usual, too lazy for the abstract sciences, too reasonable to finish turning my brain with metaphysics, and very disgusted with everything called books of taste. I am on fairly good terms with my father, and I have an angola³ and a greyhound bitch who, after Mme d'Athlone, are my dearest loves and my greatest delights.
 
 It was said that the King of France had given away twenty-six regiments: tell me whether the comte de Wittgenstein has one. It was about him that I wanted you to talk to me of yourself without knowing that I took an interest in it; I took only a very feeble interest, and I take none at all now. He planned to marry me; I hear no more of him; no doubt he has some other plan. No matter, I might well marry one of these days to put an end to the uncertainties, the plans, the contradictions. My star is strange! If you were sitting at the corner of my fire I would tell you many things, but how to chat from so far!
+
+…
 
 Utrecht, this 13th March 1770.
 Address: to Lausanne.
@@ -3616,6 +3681,8 @@ Mme d'Athlone is desolate, and I laugh, I paint, and tears sometimes come to my 
 
 Write to me as quickly as you can if you advise me to drag the other affair out; I shall see what I can do… It seems to me, however, that it is too late and that I must follow my destiny. If I could still marry the man I love, would it not be the best fortune of all?
 
+…
+
 Utrecht, this 13th April 1770.
 
 ¹ The comte de Wemyss, peer of Scotland, baron of Elcho, colonel of the Guards of the Pretender Charles-Edward, had had to leave Scotland like his comrade in arms My Lord Marshal (Lord Keith). He lived at Cottendart, near Colombier, that is, in the immediate neighbourhood of the Charrière family. Belle does not appear ever to have met him.
@@ -3630,6 +3697,8 @@ Here is what my plan was before your last letter, and I think one should have no
 
 I leave you to meditate on this humour and this plan, and I ask you whether you do not think as I do that M. de Wittgenstein should be left to his destiny without entangling him in mine. Do however what you please, but remember well that M. de Wittg. coming here would not thereby be assured of having me, that he should not think himself certain, for I have a lover whom I love. I believe you will not write to M. de Wittgenstein. Goodbye.
 
+…
+
 Address: at Huningue, near Basle.
 
 ## Letter 123 (R. 154)
@@ -3640,11 +3709,13 @@ There is often a little misunderstanding between us; I do not know where it can 
 
 If my father had not demanded secrecy I should have made no mystery to you of the comte de Wittgenstein, but you (to say it in passing), but you, why declaim against your comrades without making an exception in favour of this man whom you esteemed? It is a justice one should always demand of oneself, and not sacrifice to the eloquence of a striking and universal picture; you would have informed me on a matter that interested me.
 
-Mme d'Athlone is in childbed of a daughter of whom I am godmother; the pleasure of seeing her recover so rapidly, the presence of M. de Saïgas, my friend and my hero,² and the gaiety and good sense that reign in this lying-in chamber, between Milady, her cousin de Randwyck, M. de Saïgas and me, all that, I say, revives my spirits and courage a little.
+Mme d'Athlone is in childbed of a daughter of whom I am godmother; the pleasure of seeing her recover so rapidly, the presence of M. de Salgas, my friend and my hero,² and the gaiety and good sense that reign in this lying-in chamber, between Milady, her cousin de Randwyck, M. de Salgas and me, all that, I say, revives my spirits and courage a little.
+
+…
 
 This 8th May 1770.
 
-² M. de Saïgas was one of the most faithful friends of Mme de Charrière, who often saw him again in Switzerland. A younger son of the house of Narbonne-Pelet, he had been governor to the Duke of Gloucester. He lived in the Pays de Vaud, where his family had taken refuge at the time of the dragonnades. He was a man of the noblest character, of a rare distinction of mind and of inexhaustible beneficence. He died at Rolle in 1813.
+² M. de Salgas was one of the most faithful friends of Mme de Charrière, who often saw him again in Switzerland. A younger son of the house of Narbonne-Pelet, he had been governor to the Duke of Gloucester. He lived in the Pays de Vaud, where his family had taken refuge at the time of the dragonnades. He was a man of the noblest character, of a rare distinction of mind and of inexhaustible beneficence. He died at Rolle in 1813.
 
 ## Letter 124 (R. 155)
 
@@ -3664,9 +3735,9 @@ Yes, I believe it, we should laugh together; I laugh too, but the bottom of my s
 
 My misfortune is such that I cannot hope for the return of my reason and my rest except from a change of state, occupations and climate; I can change only by marrying, and I make myself a scruple, very well founded, it seems to me, and not at all romantic, about associating a husband with my lot, from the fear I have of becoming still more melancholic some day, and perhaps quite mad; so that, in order to give myself a chance of being happier, I make the man I should marry run one of being very unhappy.
 
-Lord Wemyss is precisely the one who inspires the fewest scruples in me, because he is the one who has the least merit, the least sensibility apparently, and the least right to a good marriage. If all these motives decide me, it will assuredly be the strangest motive for a decision anyone ever had.
+Lord Wemyss is precisely the one who inspires the fewest scruples in me, because he is the one who has the least merit, the least sensibility apparently, and the least right to a good marriage. If all these *leasts* decide me, it will assuredly be the strangest motive for a decision anyone ever had.
 
-As for the man I love, he knows me so well, I have so many times warned him since the question of marrying him arose, so many times exaggerated to him my faults, my melancholy and the risks he might run, advising him, so to speak, to renounce me, that since he persists, it is his affair. If he were rich, I should nevertheless not dare marry him; but he is poor, he loves me and I love him. I should therefore receive with joy my father's consent, if he gave it without reluctance. But to force him to give it by my obstinacy, my entreaties, my persecutions, that I will not do; perhaps I should obtain nothing, but if I succeeded and then saw my father grieved, discontented, afflicted, ill perhaps, — and given his age my fears may go still further, — I should hate myself, I should detest the happiness I had obtained at the expense of his. He does not open his mouth on the chapter of Lord Wemyss; I do not know whether he regrets M. de Wittg. and bears me ill will for having been put off that affair, or whether this one displeases him, or whether, finally, every marriage equally displeases him for me; but the pretension of keeping me for ever at home would be so unjust that I shall go my way none the less.
+As for the man I love, he knows me so well, I have so many times warned him since the question of marrying him arose, so many times exaggerated to him my faults, my melancholy and the risks he might run, advising him, so to speak, to renounce me, that since he persists, it is his affair. If he were rich, I should nevertheless not dare marry him; but he is poor, he loves me and I love him. I should therefore receive with joy my father's consent, if he gave it without reluctance. But to force him to give it by my obstinacy, my entreaties, my persecutions, that I will not do; perhaps I should obtain nothing, but if I succeeded and then saw my father grieved, discontented, afflicted, ill perhaps, — and given his age my fears may go still further, — I should hate myself, I should detest the happiness I had obtained at the expense of his. He does not open his mouth on the chapter of Lord Wemyss; I do not know whether he regrets M. de Wittg. and bears me ill will for having become disgusted with that affair, or whether this one displeases him, or whether, finally, every marriage equally displeases him for me; but the pretension of keeping me for ever at home would be so unjust that I shall go my way none the less.
 
 One must know very little of the minds and the cast of our house to propose a journey to Plombières to me! What trouble I had to go and spend thirteen days at Spa! My brother the sailor is in France for his health; this journey was very necessary to him, but his stay in that country is rather costly. My brother the captain is in France to see the fortified places, the garrisons and the manoeuvres; the pretext is to learn his trade, whereas he never opens a book or a map at home. Seeing that he greatly needed to leave Utrecht, I solicited his first journey two years ago: he went to Spa, Aix, Brunswick, Berlin, Stettin, Hamburg, Cassel, and his absence lasted nearly a year. Bad company has none the less taken hold of him again this winter; he has been no less idle nor less libertine. Now he has left again, he travels through the frontier towns, he has made a trip to Paris, and though he is neither gambler nor spendthrift, his journeys are expensive too. My father has funds in France: you know how much they have fallen, and you see well that I cannot speak of going to Plombières for my pleasure. And who would accompany me? Besides, I cannot leave my father and my brother alone together: they fear each other, they have between them no rapport, no society, no familiarity; I do not know what they will do when I leave them altogether for an establishment, but to leave them for a fancy, that is impossible.
 
@@ -3773,7 +3844,11 @@ You will perhaps find me importunate, but I am your old and true friend; that is
 
 (R. 160)
 
+…
+
 All at once I doubted whether my zeal was not indiscreet and whether you would still be willing to suffer my sincerities as in the old days. I stopped. Burn unread what I have written…
+
+…
 
 My brother was much touched by the welcome you gave him and by your obliging proposals. He is, I hope, in Italy by now. I had news of him from Nice, where he was waiting for a Dutch ship to cross to Leghorn. I count on making a trip to Lausanne in March. I am fairly well, in spite of the snow and the bise. People are not too dissatisfied with me, and I am very satisfied with others. I work, I play chess, I write, and I receive many letters. Mme de Corcelles will send me pastels, and then I shall paint; meanwhile I am cutting out profiles, a little talent of which I had not known. Had I thought of it sooner, I should have in my portfolio all my relations and friends in Holland.
 
@@ -3811,7 +3886,11 @@ That princess of the *Odyssey* had not wit like yours, she had not nerves like h
 
 ## Letter 131 (R. 163a)
 
+…
+
 I shall guard myself at Lausanne against the meals and the agitations of dress and society, which do me a hundred times more harm than water and sun. So you will not be there, it is decided, then! You say you are not sorry and that I must not be; very well, I shall try to see the matter from that side. I promised to tell you all I shall think of Lausanne and the Lausannois; I shall keep my word, provided that all our tacit pacts and others of mutual discretion hold firm on this occasion. For the welcome I shall be given, even if it is not very sincere, even if it hides little falsenesses, glossing and mockery, will nevertheless deserve a kind of gratitude on my part, supposing that I do not see clearly the underside of the cards, but only suspect it; and I should be like them if, receiving their civilities, I judged them spitefully in public. But if my judgments stay in your hands, nothing can be reproached to me, and delicate good faith will not be wounded. So respect your promises of silence, at least as regards those whom this delicacy will oblige me to spare.
+
+…
 
 This 18 March 1772.
 
@@ -3833,15 +3912,17 @@ Colombier, this 23 April 1772.
 
 You will have found that I was very slow to write to you: I was slow with regret. At Lausanne I had no time to recognise myself; I rose late, because I did not go to bed till one hour after midnight; I dressed, I went to spend an hour with Mlle de Mauclerc, always ill and crippled; we dined, we paid or received visits; then we went to some party for the day and supped in town. The last days, they also gave me breakfasts. It is a fatigue I cannot bear; but people were so civil that I could not resist anything. I left Lausanne much amused, much grateful and much afflicted with a cold (1). Back here, I have taken charge of the running of the house; here I am a housekeeper and often a cook; it occupies and amuses me.
 
+…
+
 Your last letter was from Ferney; I was very glad that you thought of me there. You wished me there, I do not wish myself there at all. He is a wicked man with a great deal of wit. I shall read him, but I shall not go and burn incense to him. You may well find my letter insipid, my descriptions flat; it is not my fault, I cannot speak of a thing except as I saw it. I am not enthusiastic about Lausanne, but I amused myself there. Mme de Sévery is amiable, Mme de Corcelles interesting, and Mlle de Villardin pleases me.
 
-Write to me, I beg you. There are no letters like yours. Adieu, count on my attachment; I shall be touched all my life by the constancy of yours. Your heart for me is good, your wit is charming, by the admission of everyone.
+Write to me, I beg you. There are no letters like yours. Adieu, count on my attachment; I shall be touched all my life by the constancy of yours. Your heart *for me* is good, your wit is charming, by the admission of everyone.
 
 (1) A few pages, which we suppress with regret, contain a very kindly description of Lausanne society and of the welcome she received from it.
 
 ## Letter 133 (R. 164)
 
-You forgave my silence while Lady Athlone was here (1). You must forgive it again, for I have my brother beside me, and he is sometimes so ill, and when he is better so amiable, that it is quite natural to think only of him. That does not mean I forget you; on the contrary, I think of you very often. I should like it always to be in an agreeable way and to be always able to admire your conduct and your star; but friends would be too great a good if one never had anything but to rejoice with them and glory in them. Everything in the world is mixed with bitterness and charm. You reproach me with too severe a way of judging others: truly, you wrong me. I judge neither with rigour nor with indulgence, I do not judge at all; I trouble myself about other people's affairs only when I absolutely cannot help it, and the least plant in my garden, the least matter in my household, a plank or a lock in my new room, occupies me more than all the judgments, all the appraisals of conduct and all the anecdotes in the world.
+… You forgave my silence while Lady Athlone was here (1). You must forgive it again, for I have my brother beside me, and he is sometimes so ill, and when he is better so amiable, that it is quite natural to think only of him. That does not mean I forget you; on the contrary, I think of you very often. I should like it always to be in an agreeable way and to be always able to admire your conduct and your star; but friends would be too great a good if one never had anything but to rejoice with them and glory in them. *Everything in the world is mixed with bitterness and charm.* You reproach me with too severe a way of judging *others*: truly, you wrong me. I judge neither with rigour nor with indulgence, I do not judge at all; I trouble myself about other people's affairs only when I absolutely cannot help it, and the least plant in my garden, the least matter in my household, a plank or a lock in my new room, occupies me more than all the judgments, all the appraisals of conduct and all the anecdotes in the world.
 
 I was a little shocked, I admit, by that display of feelings and tenderness that you made to me on the subject of your divorce; I told you my thought sincerely, and as up to now you had never been angry at my sincerity, I was not wrong in that; but I was wrong in that, being much pressed when I wrote to you, I had no time to soften what I wanted to say to you; I was laconic because I was pressed, and the laconic is harsh when the mind is disposed in an unhappy way. I ought to have put off writing and written only at leisure; I beg your pardon for my dry, hard phrases.
 
@@ -3865,6 +3946,8 @@ I have had pleasant news of you, my dear d'Hermenches. M. Chaillet (1) came runn
 
 I asked M. Chaillet what he had told you of me: he told you that I went out little, that I was often alone, with my books and my work; precisely, he found me alone with my chambermaid, she folding shirts, I doing tapestry. During the day I am hardly ever alone, but in the evening it is my favourite way of being. M. de Charrière was playing his game of tarot at M. Chaillet's, while his son talked to me here about you; then we meet again with pleasure at supper, each having passed the evening as he pleased.
 
+…
+
 Some pathetic newsmonger painted Mme d'Hermenches to me two months ago as dying; I was very sorry, on account of the public and above all on account of your own heart: had it happened so soon after the divorce, you would have remembered it all your life in an unhappy way. M. Tissot (2) came to Colombier some time afterwards and told me that she was neither dead nor dying. I asked M. Chaillet for news of her, and it turns out that she is so well that every day she is at the comedy from two o'clock till eight. I laughed at my credulity and my fear (3).
 
 You say you did not receive that letter I gave to my brother for you: that is very strange. He wrote to me from Lausanne that you were expected there and that my letter would be handed to you when you arrived. Can he have kept it? Can he have put it into unsafe hands? I beg you to inquire; it would not be at all agreeable if it were read by anyone but you.
@@ -3880,6 +3963,8 @@ In it I gave you the history of my brusque laconicism, which had angered you in 
 1773
 
 … We have had extreme cold; I think it will have been the same with you. I have a cold, which removes me more than ever from society and from Neuchâtel. I have nevertheless seen the play. It is the first time I have seen an amateur company. In this one nothing is bad, but it is cold; comic operas lend themselves a little more to illusion than comedies, where one sees from one end to the other Monsieur So-and-so and Madame So-and-so, and not at all the characters of the piece. They gave *La Gageure* (1). Mme Du Peyrou (2) astonished me by the dignity, finesse and ease of her playing; her figure is noble and her pronunciation distinct, so that she has everything needed for an excellent Mme Préville… I work a great deal, I read a little. I read M. de Bougainville with great pleasure. I have in my hands now one old book, now another; it is a lazy amusement. I am not bored: M. de Charrière is too amiable and I love him too much for me to be able to be bored beside him. If my nerves did not so often make me suffer, I should be happier still.
+
+…
 
 Colombier, this 14 February 1773.
 
@@ -3936,16 +4021,18 @@ See what an energetic picture of the most complete sullenness, and that from the
 
 We are a large party here, my sister and her husband with all their children, my sister-in-law with hers and her husband, and my younger brother, who has not yet a wife. My father appears very content to see us thus gathered and in good accord, all satisfied with one another. My husband is esteemed and cherished by all my family; everyone applauds my choice and shares my feelings. Mme d'Athlone does not let a day pass without seeing me.
 
+…
+
 There are many friends, sweetnesses, ties; yet we shall soon have to leave. M. de Charrière would like to be at home before the grape harvest, and he is right to want it. I do not yet know the exact time of our departure, nor what road we shall take. Our servants are not very well; perhaps we shall go by short stages to spare fatigue to a young man who serves us and whom we love very much.
 
-If you wish to tell me your troubles at Paris, your designs, your projects, you will always find in me my old discretion, and in spite of my indifference
+If you wish to tell me *your troubles at Paris*, your designs, your projects, you will always find in me my old discretion, and in spite of my indifference
 
 "… for fortune,
 For its games, for the pomp and grandeur of kings,"
 
 the vanities that interest you will interest me still. Formerly I overwhelmed you with blame and advice. Besides the taste I had for wit, for your wit, for your letters, the most agreeable one can receive, I had the folly to believe that I should reform you, that I should make you wiser and happier, and that made me very lively about our liaison. You said so much good of me to me that I thought myself very clever, very eloquent, worthy of taking the greatest ascendancy over you.
 
-I have learned to do myself justice. My zeal may have pleased you, but it never governed you; it is silent since I am convinced of its (2)… but my friendship is not extinguished; I no longer have the same vivacity in writing to you, but you interest me always.
+… I have learned to do myself justice. My zeal may have pleased you, but it never governed you; it is silent since I am convinced of its (2)… but my friendship is not extinguished; I no longer have the same vivacity in writing to you, but you interest me always.
 
 One thing more diminishes my eagerness for our correspondence: I cannot think of writing to you without thinking of my letters of former times, and that thought disquiets me. I do not remember ever having had anything dishonest in my heart, but I know in general that I used to say everything I thought, and that I must have thought many imprudent follies, and above all ridiculous to say. That is not serious enough for me to ask you positively for my letters, and the request would have the air of a distrust of you that I do not have. But, on the other hand, since I have been married, everything that could wound my husband in the least having become of extreme importance to me, I write to you less willingly because… (2) I cannot write to you without recalling ideas that I prefer to put away.
 
@@ -3962,9 +4049,11 @@ I am very glad that the Marquis de Bellegarde made you think of me, and in a way
 
 You are very fortunate to be so content with Mademoiselle your daughter: such as you paint her to me, she well deserves that you be content with her. It is precisely what a daughter ought to be. For the rest, I see happily that one may arrive at the same goal by different roads. We are here under the same roof three women whose education and youth have differed greatly, and yet our husbands have no complaint of any of us; the other two are very good mothers, and I flatter myself that I should be one too, supposing God gave me children. It may well be that the young Lausannoises whom you satirise will end by turning out very well.
 
-I find you still a little biting for a philosopher; but I love you well like that, and if I saw you with that gentle, benign philosophy that makes one indulgent towards others and oneself and fortune, it would throw me so much that your letters would no longer give me the same pleasure. I must always recognise you in them for them to please me, I must find in them that salt that belongs only to you, that mixture of gaiety and bitterness that makes all your pictures so piquant; I need you, in speaking to me of your appraisals all calm, all just, all full of philosophy, still to show me exaggerated impressions in a style full of fire: then I recognise you, I read avidly, and the longest letter seems to me short, and much too short.
+I find you still a little biting for a philosopher; but I love you well like that, and if I saw you with that gentle, benign philosophy that makes one indulgent towards others and oneself and fortune, it would disconcert me so much that your letters would no longer give me the same pleasure. I must always recognise you in them for them to please me, I must find in them that salt that belongs only to you, that mixture of gaiety and bitterness that makes all your pictures so piquant; I need you, in speaking to me of your appraisals all calm, all just, all full of philosophy, still to show me exaggerated impressions in a style full of fire: then I recognise you, I read avidly, and the longest letter seems to me short, and much too short.
 
 If you write to me soon, address your letter to my father's house at Utrecht: perhaps I shall have left for Switzerland. My departure is perhaps very near; perhaps it will be put off again; in any case, your letter will be sent on to me from here, and that will delay it only a few days.
+
+…
 
 Adieu. I am in a great hurry, I even fear my letter will reach the post too late; I should be very sorry, having already been too slow in answering you. I have seen so many people these days, I have been so busy with farewells, trunks, etc., etc., that I no longer know how to read or write.
 
