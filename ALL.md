@@ -2024,9 +2024,7 @@ I sent her a pretty material to dress herself in: my aunt said it was good at mo
 
 — It is very ugly, it is dreadful!
 
-And then no one dares take it. Everything is made up for. Believe me, I should be wrong to be proud. If a single *feudwin*¹ inflamed me… I am not frozen, but I am not so respectable. You won't say that my look is respectable; my heart (let it not give itself airs) is hardly so either… Now that I have taught you so well to read in it, I often dare not raise my eyes before you. Goodnight, I am going to bed. My cousins are worth much more. Goodnight, Father Confessor. I don't believe in your hell, but I have faith in a purgatory.
-
-¹ Printed "feudwin", apparently a Dutch word; I cannot gloss it with certainty. See Status.
+And then no one dares take it. Everything is made up for. Believe me, I should be wrong to be proud. If a *divine fire* alone inflamed me… I am not frozen, but I am not so respectable. You won't say that my look is respectable; my heart (let it not give itself airs) is hardly so either… Now that I have taught you so well to read in it, I often dare not raise my eyes before you. Goodnight, I am going to bed. My cousins are worth much more. Goodnight, Father Confessor. I don't believe in your hell, but I have faith in a purgatory.
 
 Sunday.
 
